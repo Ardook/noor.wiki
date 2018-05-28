@@ -83,7 +83,7 @@ The PBRT book has been instrumental in the development of Noor.  The book has be
 * All the rest of the assets are created by me using Autodesk Maya
 
 ##### ScreenShots:
-[![metals](screenshots/50percent/metals.jpg){:height="128px" width="512px"}](screenshots/100percent/metal.jpg)
+[![metals](docs/screenshots/50percent/metals.jpg){:height="128px" width="512px"}](screenshots/100percent/metal.jpg)
 [![smooth plastic](screenshots/50percent/screenshot-23-05-2018-10-05-35.jpg)](screenshots/100percent/screenshot-23-05-2018-10-05-35.jpg)
 [![rough plastic](screenshots/50percent/screenshot-23-05-2018-10-08-01.jpg)](screenshots/100percent/screenshot-23-05-2018-10-08-01.jpg)
 [![smooth gold](screenshots/50percent/screenshot-22-05-2018-13-28-56.jpg)](screenshots/100percent/screenshot-22-05-2018-13-28-56.jpg)
